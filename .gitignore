@@ -1,0 +1,12 @@
+/target
+/dist
+**/*.rs.bk
+*.pdb
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+.direnv/
+.env
+.env.*
