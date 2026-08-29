@@ -24,6 +24,9 @@ truecolor · CRT scanlines · shrinking rooms · portals · hunters · arcade ta
 
 ---
 
+<img width="1454" height="867" alt="Screenshot 2026-08-28 at 19 00 28" src="https://github.com/user-attachments/assets/0a3b35ab-fc3c-4db4-917b-4728cbc3f703" />
+
+
 ## Jack in
 
 ```bash
